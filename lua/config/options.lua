@@ -21,8 +21,7 @@ opt.smartcase = true
 -- opt.cursorline = true
 
 opt.termguicolors = true
-opt.background = "light"
--- opt.background = "dark"
+opt.background = "dark"
 -- opt.signcolumn = "no"
 
 opt.backspace = "indent,eol,start"

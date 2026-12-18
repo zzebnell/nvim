@@ -4,9 +4,9 @@
       "rev": "85f295e43550bc968b66d95d8bfd6e12bb17df08",
       "src": "https://github.com/vyfor/cord.nvim"
     },
-    "gruber-darker.nvim": {
-      "rev": "35cb97959ef01f7193c94c404c13ddb3d4346654",
-      "src": "https://github.com/blazkowolf/gruber-darker.nvim"
+    "gruvbox-material": {
+      "rev": "11d779b26a9ab2b3db8c22c6ac9fb6e8ed4fea79",
+      "src": "https://github.com/sainnhe/gruvbox-material"
     },
     "nvim-tree.lua": {
       "rev": "355bcc85a48f45b3e728219f10b880d569928965",
@@ -27,6 +27,10 @@
     "telescope.nvim": {
       "rev": "40aedd8a68c78a656a10a8d62d80c54af59420fb",
       "src": "https://github.com/nvim-telescope/telescope.nvim"
+    },
+    "template.nvim": {
+      "rev": "308f6f8f0bf98cb7c71855ffa8a3019a5642d1cd",
+      "src": "https://github.com/nvimdev/template.nvim"
     }
   }
 }
